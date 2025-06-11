@@ -157,7 +157,7 @@ public class RawENUSensor extends ISensor implements SensorEventListener {
 
 Example: `cd main/cpp && git submodule add https://github.com/maddevsio/mad-location-manager-lib.git`
 
-1. Change the `CMakeLists.txt` file in `main/cpp`. Probably there is a better way to build filter, but here is example file which works on my machine:
+1. Change the `CMakeLists.txt` file in `main/cpp`. Probably there is a better way to build the filter, but here is an example file which works on my machine:
 
 ```
 cmake_minimum_required(VERSION 3.22.1)
@@ -289,7 +289,7 @@ Java_com_example_mlm_1example_MainActivity_processGPS(
 }
 ```
 
-1. Somewhere in android (in example in MainActivity.java):
+1. Somewhere in Android define these functions (for example in MainActivity.java):
 ```
     static {
         System.loadLibrary("mlm_filter_android");
